@@ -1,0 +1,53 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0lbmmu637a80r.js"
+3:"/_next/static/chunks/22qja1lsj-hdm.js"
+4:"/_next/static/chunks/0xygqpxqquelf.js"
+5:I[86567,["$2","$3","$4"],"Visit"]
+6:I[91823,["$2","$3","$4"],"MapStage"]
+7:I[36172,["$2","$3","$4"],"TopBar"]
+8:I[39756,["$2","$3","$4"],"default"]
+9:I[37457,["$2","$3","$4"],"default"]
+a:"StoryPanelLoader"
+b:I[14383,["$2","$3","$4"],"$a"]
+c:I[19964,["$2","$3","$4"],"CardsLoader"]
+d:I[36172,["$2","$3","$4"],"MapControls"]
+e:I[36172,["$2","$3","$4"],"StageNotices"]
+f:I[36172,["$2","$3","$4"],"Attribution"]
+10:I[36172,["$2","$3","$4"],"TabBar"]
+11:I[36172,["$2","$3","$4"],"SearchDialog"]
+12:I[67272,["$2","$3","$4"],"PreviewGate"]
+24:"ViewportBoundary"
+25:I[97367,["$2","$3","$4"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2","$3","$4"],"$26"]
+28:"$Sreact.suspense"
+:HL["/_next/static/chunks/22sj3m315tyg2.css","style"]
+:HL["/_next/static/chunks/1fx_1ubcz0rv2.css","style"]
+14:X
+17:X
+17:C
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"gf-page _9-4i_G_page","children":["$","article",null,{"className":"_9-4i_G_article","children":[["$","p",null,{"className":"gf-micro _9-4i_G_kicker","children":"About"}],["$","h1",null,{"className":"gf-display-2","children":"Accessibility statement"}],["$","div",null,{"className":"_9-4i_G_body","children":[["$","p",null,{"data-testid":"draft-flag","children":[["$","strong",null,{"children":"Draft, not yet approved."}]," It is read and approved before launch, and updated whenever the site is tested again."]}],["$","p",null,{"children":"GlobeFront aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. It has not yet been assessed against them in full, so it does not yet claim to conform."}],["$","h2",null,{"children":"What has been built and tested"}],["$","ul",null,{"children":[["$","li",null,{"children":"The pages are built to be used with a keyboard, with a visible focus ring on every control. A GeoBrief’s tour has its own keys: Space plays or pauses, the arrow keys change chapter, E explores and T opens the text version. On 19 December 2026 a scripted walk-through pressed Tab through all 17 pages: every stop had a name and a drawn focus ring, and came into view."}],["$","li",null,{"children":"Every GeoBrief has a text version with the same content and sources."}],["$","li",null,{"children":"An automated scan (axe-core, the WCAG 2.2 A and AA rules) of every page, the search, an open development and a GeoBrief’s tour found no failures on 19 December 2026, at desktop and phone sizes. An automated scan finds only some problems."}],["$","li",null,{"children":"Everything that can be inspected on the map is also listed beside it, and each development on the globe is also in the World developments list, with its status in words, not colour alone."}],["$","li",null,{"children":["The site follows your system’s reduced-motion setting, and the “Reduce effects” switch on the ","$L19"," page turns off 3D terrain."]}],"$L1a","$L1b"]}],"$L1c","$L1d","$L1e","$L1f","$L20"]}]]}]}],["$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$14"}}]]
+15:[["children",{"s":"accessibility","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@16","v":"$17","s":"$14"},"c":"$Q18"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/22sj3m315tyg2.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1fx_1ubcz0rv2.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0lbmmu637a80r.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/22qja1lsj-hdm.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0xygqpxqquelf.js","async":true}]],["$","html",null,{"lang":"en-GB","className":"_3WBcSq_variable FQaqCq_variable nngANq_variable k3BbwW_variable","children":["$","body",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Lb",null,{"briefs":[]}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}]]}]}]]}],"p":"$@13","v":null,"s":"$14"},"c":"$Q15"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#03060B"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Accessibility statement · GlobeFront"}],["$","meta","1",{"name":"description","content":"The world, explained by its geography: an interactive globe and short sourced GeoBriefs."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@29","v":null,"s":"$14"}},"a":"$@2a","u":"$@2b","b":"rZ9gIUD9O718Mrlnqvo8l"}
+2c:I[22016,["$2","$3","$4"],""]
+2d:I[97367,["$2","$3","$4"],"OutletBoundary"]
+:HL["/_next/static/chunks/24422_-97eres.css","style"]
+19:["$","$L2c",null,{"href":"/about","children":"About"}]
+1a:["$","li",null,{"children":"The colour pairs used for text are checked against WCAG contrast ratios."}]
+1b:["$","li",null,{"children":"The Teach page prints as a black-on-white worksheet."}]
+1c:["$","h2",null,{"children":"Known gaps"}]
+1d:["$","ul",null,{"children":[["$","li",null,{"children":"The globe itself is a drawing: a screen reader cannot read it. What it shows is available in the lists, cards and text versions."}],["$","li",null,{"children":"The site has not yet been tested by a person using a screen reader."}],["$","li",null,{"children":"Phone layouts have been tested at phone sizes on a laptop, not on real phones."}]]}]
+1e:["$","h2",null,{"children":"Tell us about a problem"}]
+1f:["$","p",null,{"children":"If something does not work for you, write to [the contact address added before launch], saying the page and what happened."}]
+20:["$","p",null,{"children":"This statement was prepared on 18 December 2026 and updated on 19 December 2026."}]
+21:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/24422_-97eres.css","precedence":"next"}]
+22:["$","$L2d",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+14:300
+2e:null
+2b:true
+14:C
+2a:0
+16:"$undefined"
+13:"$undefined"
+29:"$undefined"
+23:"$undefined"

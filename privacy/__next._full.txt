@@ -1,0 +1,58 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0lbmmu637a80r.js"
+3:"/_next/static/chunks/22qja1lsj-hdm.js"
+4:"/_next/static/chunks/0xygqpxqquelf.js"
+5:I[86567,["$2","$3","$4"],"Visit"]
+6:I[91823,["$2","$3","$4"],"MapStage"]
+7:I[36172,["$2","$3","$4"],"TopBar"]
+8:I[39756,["$2","$3","$4"],"default"]
+9:I[37457,["$2","$3","$4"],"default"]
+a:"StoryPanelLoader"
+b:I[14383,["$2","$3","$4"],"$a"]
+c:I[19964,["$2","$3","$4"],"CardsLoader"]
+d:I[36172,["$2","$3","$4"],"MapControls"]
+e:I[36172,["$2","$3","$4"],"StageNotices"]
+f:I[36172,["$2","$3","$4"],"Attribution"]
+10:I[36172,["$2","$3","$4"],"TabBar"]
+11:I[36172,["$2","$3","$4"],"SearchDialog"]
+12:I[67272,["$2","$3","$4"],"PreviewGate"]
+24:"ViewportBoundary"
+25:I[97367,["$2","$3","$4"],"$24"]
+27:"MetadataBoundary"
+28:I[97367,["$2","$3","$4"],"$27"]
+29:"$Sreact.suspense"
+2b:I[68027,["$2","$3","$4"],"default",1]
+:HL["/_next/static/chunks/22sj3m315tyg2.css","style"]
+:HL["/_next/static/chunks/1fx_1ubcz0rv2.css","style"]
+:HL["/_next/static/media/ibm_plex_sans_latin_400_normal-s.p.1xf5nwxyfigak.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/ibm_plex_sans_latin_500_normal-s.p.2i4a1iuj6lbvw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/ibm_plex_sans_latin_600_normal-s.p.2ovda_azncp9b.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/source_serif_4_latin_600_normal-s.p.1hueffaspwr_u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/24422_-97eres.css","style"]
+:HC["https://gibs.earthdata.nasa.gov",""]
+:HC["https://tiles.mapterhorn.com",""]
+:HL["/poster/globe.webp","image",{"fetchPriority":"high"}]
+14:X
+15:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"gf-page _9-4i_G_page","children":["$","article",null,{"className":"_9-4i_G_article","children":[["$","p",null,{"className":"gf-micro _9-4i_G_kicker","children":"About"}],["$","h1",null,{"className":"gf-display-2","children":"Privacy notice"}],["$","div",null,{"className":"_9-4i_G_body","children":[["$","p",null,{"data-testid":"draft-flag","children":[["$","strong",null,{"children":"Draft, not yet approved."}]," GlobeFront is not public yet. This notice is read and approved before launch, and it was drafted without a lawyer."]}],["$","h2",null,{"children":"Who is responsible"}],["$","p",null,{"children":"The controller of your data is [the founder’s name and a contact email address are added here before launch]. Write to that address to see, correct or delete what GlobeFront holds about you, to leave the email list, or to object to any use below."}],["$","h2",null,{"children":"What is kept, why, and for how long"}],["$","ul",null,{"children":[["$","li",null,{"children":[["$","strong",null,{"children":"The email list."}]," Your address, the sentence you agreed to and when. Used only to tell you about new GeoBriefs. Lawful basis: your consent, which you can withdraw at any time. Deleted when you leave the list, and after 24 months at the latest."]}],["$","li",null,{"children":[["$","strong",null,{"children":"Educator interest and enquiries."}]," What you type in the form. Used to reply to you. Lawful basis: legitimate interests (answering an enquiry you sent). Kept for 24 months."]}],["$","li",null,{"children":[["$","strong",null,{"children":"“Was this brief worth your time?”"}]," The brief, your answer and, if you came from a class link, the class code. Lawful basis: legitimate interests (improving the briefs). Kept for 13 months."]}],"$L16","$L17","$L18","$L19"]}],"$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21"]}]]}]}],["$L22"],"$L23"]}],"p":false,"v":null}}]]
+13:[["children",{"s":"privacy","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q15"}]]
+0:{"P":null,"c":["","privacy",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/22sj3m315tyg2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1fx_1ubcz0rv2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0lbmmu637a80r.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/22qja1lsj-hdm.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0xygqpxqquelf.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en-GB","className":"_3WBcSq_variable FQaqCq_variable nngANq_variable k3BbwW_variable","children":["$","body",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Lb",null,{"briefs":[]}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":"$L26"}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":"$L2a"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$2b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/22sj3m315tyg2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1fx_1ubcz0rv2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"rZ9gIUD9O718Mrlnqvo8l"}
+2c:I[22016,["$2","$3","$4"],""]
+2d:I[97367,["$2","$3","$4"],"OutletBoundary"]
+14:C
+16:["$","li",null,{"children":[["$","strong",null,{"children":"Reports of a problem with a development."}]," What you write, the development and the time. Lawful basis: legitimate interests (correcting what GlobeFront shows). Kept for 13 months."]}]
+17:["$","li",null,{"children":[["$","strong",null,{"children":"Class quiz results."}]," Only when the quiz was opened from a class link, and only if you did not choose to leave your answers out: whether each answer was right, your two answers about confidence, and the class code. Never your name or anything you type. Your lecturer sees totals for the class, and only once at least five students have finished. Lawful basis: legitimate interests (the class’s teaching). Kept for 13 months."]}]
+18:["$","li",null,{"children":[["$","strong",null,{"children":"How the site is used."}]," When you start or finish a brief, open a chapter, World developments, a development or a source, finish the activity or quiz, or send a form, the site notes that event, the brief or item it concerns, a ",["$","code",null,{"children":"ref"}]," code if the link you followed had one (for example from a video), and the class code if you came from a class link. No cookie is set and nothing identifies you or your browser: no IP address, no device details, no identifier that follows you between visits. If your browser asks sites not to track it (Global Privacy Control or Do Not Track), nothing is sent. Lawful basis: legitimate interests (knowing whether the briefs are used). Kept for 13 months."]}]
+19:["$","li",null,{"children":[["$","strong",null,{"children":"Security."}]," To stop floods of messages, each form counts recent requests using a code made from a random value that changes every day. The counts are held in memory, never written down, and gone within 24 hours. GlobeFront’s own server does not store IP addresses."]}]
+1a:["$","p",null,{"children":["The ",["$","code",null,{"children":"ref"}]," and class code are kept in your browser’s session storage for the tab you opened, so they survive moving between pages. They are not cookies and are deleted when you close the tab."]}]
+1b:["$","h2",null,{"children":"Who else receives data"}]
+1c:["$","p",null,{"children":"The globe’s imagery and terrain are loaded by your browser from NASA’s Global Imagery Browse Services (gibs.earthdata.nasa.gov) and from Mapterhorn (tiles.mapterhorn.com). Like any website you load from, they receive your IP address and which map tiles were requested. These are the only requests your browser makes to anyone other than GlobeFront. There are no advertising or analytics services, no tracking pixels and no fonts or scripts from other sites."}]
+1d:["$","p",null,{"children":"The company that hosts GlobeFront, and any service used to send the email list, will be named here before launch. Nothing is sold or shared for marketing."}]
+1e:["$","h2",null,{"children":"Your rights"}]
+1f:["$","p",null,{"children":"You can ask to see, correct or delete your data, object to its use, or withdraw consent, by writing to the address above. If you are unhappy with the answer, you can complain to the Information Commissioner’s Office (ico.org.uk)."}]
+20:["$","p",null,{"children":"GlobeFront is not aimed at people under 18."}]
+21:["$","p",null,{"children":["See also the ",["$","$L2c",null,{"href":"/accessibility","children":"accessibility statement"}],"."]}]
+22:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/24422_-97eres.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+23:["$","$L2d",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+26:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#03060B"}]]
+2a:[["$","title","0",{"children":"Privacy notice · GlobeFront"}],["$","meta","1",{"name":"description","content":"The world, explained by its geography: an interactive globe and short sourced GeoBriefs."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]
+2e:null

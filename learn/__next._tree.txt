@@ -1,10 +1,13 @@
-:HL["/_next/static/chunks/24v7jlpwjnarr.css","style"]
+:HL["/_next/static/chunks/22sj3m315tyg2.css","style"]
 :HL["/_next/static/chunks/1fx_1ubcz0rv2.css","style"]
 :HL["/_next/static/media/ibm_plex_sans_latin_400_normal-s.p.1xf5nwxyfigak.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/ibm_plex_sans_latin_500_normal-s.p.2i4a1iuj6lbvw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/ibm_plex_sans_latin_600_normal-s.p.2ovda_azncp9b.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/source_serif_4_latin_600_normal-s.p.1hueffaspwr_u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/chunks/24422_-97eres.css","style"]
+:HC["https://gibs.earthdata.nasa.gov",""]
+:HC["https://tiles.mapterhorn.com",""]
+:HL["/poster/globe.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"learn","h":96,"c":"$Q2"}]]
-0:{"b":"aAxcBAcaou_ILuV6whUw-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"rZ9gIUD9O718Mrlnqvo8l","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

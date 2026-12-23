@@ -1,5 +1,8 @@
-:HL["/_next/static/chunks/24v7jlpwjnarr.css","style"]
+:HL["/_next/static/chunks/22sj3m315tyg2.css","style"]
 :HL["/_next/static/chunks/1fx_1ubcz0rv2.css","style"]
+:HC["https://gibs.earthdata.nasa.gov",""]
+:HC["https://tiles.mapterhorn.com",""]
+:HL["/poster/globe.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"aAxcBAcaou_ILuV6whUw-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"rZ9gIUD9O718Mrlnqvo8l","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
